@@ -14,5 +14,5 @@ Donde para que la asignacion funcione, "a" debe ser la variable a crear, "t" el 
 
 Es importante destacar que, si bien la este se encarga de realizar toda esta logica y de manejar cada instruccion, varios de sus subprocesos le son posibles debido a la utilizacion de varias funciones que le permiten llevar a cabo acciones especificas como la realizacion de una operacion, la obtencion de algun dato necesario de una variable existente, llevar el control de los scopes, el contacto con el json, el envio de mensajes, la creacion de los diversos logs e incluso poder saber si una variable existe o no. 
 
-## * Algoritmos de busqueda de variable (IsOrNot,searchInScope)
+## * Algoritmos de busqueda de variable (IsOrNot, searchInScope)
 Estos funcionan de manera similar, recibiendo una serie de datos de una variable y cumpliendo diferentes acciones según sea el caso. IsOrNot se encarga de verificar si una variable existe o no, mediante un ciclo que recorre todos los elementos dentro de la lista de variables. En cada iteración, se enlistan los datos de cada variable que se encuentra en la lista de variables principal. Esto ya que cada variable es guardada en la lista principal junto con sus datos importantes, cada dato dividido por "|". Entonces, por cada variable en la lista principal, sus datos son separados por precisamente "|"  
