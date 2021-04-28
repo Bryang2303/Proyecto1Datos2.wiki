@@ -9,4 +9,5 @@ Si la linea de codigo describe una creacion de una variable, este reconoce el ti
 * t a = b
 * t a = b operador b
 * t a = a operador b
-Donde para que la asignacion funcione, "a" debe ser la variable a crear, "t" el tipo de la misma, "v" es el valor que se le quiere asignar, "b" debe ser una variable cualquiera existente y el "operador" se refiere a una de las cuatro operaciones matemáticas básicas.
+
+Donde para que la asignacion funcione, "a" debe ser la variable a crear, "t" el tipo de la misma, "v" es el valor que se le quiere asignar, "b" debe ser una variable cualquiera existente y el "operador" se refiere a una de las cuatro operaciones matemáticas básicas (+,-,*,/).
