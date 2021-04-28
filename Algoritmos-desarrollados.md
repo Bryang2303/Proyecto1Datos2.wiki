@@ -11,3 +11,5 @@ Si la linea de codigo describe una creacion de una variable, este reconoce el ti
 * t a = a operador b
 
 Donde para que la asignacion funcione, "a" debe ser la variable a crear, "t" el tipo de la misma, "v" es el valor que se le quiere asignar, "b" debe ser una variable cualquiera existente y el "operador" se refiere a una de las cuatro operaciones matemáticas básicas (+,-,*,/).
+
+Por otra parte, si la accion a realizar corresponde a una reasignacion de valor de una ya existente, el algoritmo detecta que la poicion 0 de la instruccion, no correponde a ninguna de las acciones anteriormente explicadas, pero sí a una variable creada con anterioridad. Es así como la reasignacion funciona bajo los mismos casos en los que la creacion de una variable es exitosa, con la diferencia de que t (tipo de variable) no existe en la linea de código.
