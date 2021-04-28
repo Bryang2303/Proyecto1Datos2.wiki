@@ -1,5 +1,18 @@
 Las estructuras desarrolladas para este trabajo son las siguentes:
 
-##*QList:{DSM
+## * QList
+Esta estructura es una lista de la propia de la herramienta QCreator,donde se utiliza para realizar concatenar los mensajes que se envian a ambos sentido, ya que de esta forma los datos son más manipulables para ser obtenidos y utilizados en los distintos metodos que los requieren para completar su función.
+
+## * Struct 
+Se realiza un variable de tipo struct quien es un puntero, ya que se utiliza para poder realizar la unica asignación de memoria dinamica y poder agregar cualquier tipo de dato. Los datos que esta estructura contiene son int, char, double, float y long, los cuales tienen un diferente tamaño en bytes
+
+## * Condicionales
+Se utilizan una serie de condicionales multiples para poder realizar las verificación adecuadas en las los datos que agrega el programador al IDE, estos condicional ayudan a encontrar el tipo y saber que hacer con ellos, para que sea interpretado por el algoritmo.
+
+## * Asignaciones 
+Se cabe destacar que se desarrollan estructuras secuenciales cuando se asignan las variable ya sea de tipo string, int, QString. Por que para este programa son de gran importancia ya que como se manejan varios tipos de datos asignar ayuda a que existan menos confuciones y problemas en la ejecución.
+
+## * Ciclos
+Se desarrollan estructuras ciclicas para poder recorrer los array o lista que se crearon para poder acceder a los datos de estas. Como este programa se basa en mucha lista que almacena datos esta estructura ciclica es de gran ayuda.
 
  
