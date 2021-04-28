@@ -1,1 +1,1 @@
-Welcome to the Proyecto1Datos2 wiki!
+Es software es creado para la interpretación del lenguaje C!, este lenguaje tiene una sintaxis igual a la del lenguaje de programacion C++.Se trata de un IDE para la interpretación, complilación y ejecución,tambien se podrá mostrar los Log del programa y tendrá una consola para obterner datos.
