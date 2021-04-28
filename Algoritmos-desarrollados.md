@@ -1,1 +1,2 @@
-dsj
+## * Algoritmo de compilacion y ejecucion de las lineas de codigo (Recon)
+Podria decirse que corresponde al algoritmo o funcion principal del Proyecto. Lo primero que este hace, es recibir una lista (QStringList) de las lineas de codigo, creada mediante la division de todo el texto introducido por el usuario, donde cada instruccion se separa por medio de la deteccion de saltos de linea. Además, recibe un numero entero el cual asignará qué tipo de ejecucion se realizará, rápida o linea por línea avanzando segun el usuario lo quiera. En cualquier caso, mediante un ciclo se genera una lista que conformada por una linea de codigo, donde cada elemto de la lista corresponde a las partes de la linea, separadas por espacios (" ").
