@@ -20,4 +20,6 @@ Estos funcionan de manera similar, recibiendo una serie de datos de una variable
 ## * Algoritmos de operaciones basicas (Solve)
 La funcion principal de estos es la de resolver una operacion basica entre dos numeros, esto incluye valores de variable tambien. De manera sencilla, estos reciben como parametros los 3 valores a operar y un entero el cual indicará la operacion a realizar respectivamente. Entonces, si este ultimo parametro corresponde a 1, la operación sera una suma, si corresponde a 2, será una resta y así de igual forma con la multiplicacion (3) y división (4). Su respectivo retorno, sera el resultado de la operacion, pero en forma de texto (QString).
 
-   
+## * Algoritmos para la creacion de Logs (log, date)
+Como parte de la implementación de una simulacion de un framework para log en el IDE, era necesario obtener la fecha, la hora y declarar distintos tipos de avisos para estos. La funcion log, al igual que la mayoría, es llamada durante la ejecucion de la funcion Recon(), cuando sucede alguna accion como una declaracion de variable, una reasignacion de valor o cualquier error dentro de esta. Esta lo primero que hace es mediante ctime y la función date, obtener la informacion de la fecha y hora actual, esta despues es pasada a un formato de texto que será adjuntado al aviso que se va a crear. EL resto de la informacion, como el tipo del aviso y el mensaje en sí, son recibidos como parametros y se adjuntan a la fecha y hora actual, para posteriormente ser agregados al cuadro de texto utilizado en el IDE para los logs.
+      
