@@ -4,7 +4,7 @@ Las estructuras desarrolladas para este trabajo son las siguentes:
 Esta estructura es una lista de la propia de la herramienta QCreator,donde se utiliza para realizar concatenar los mensajes que se envian a ambos sentido, ya que de esta forma los datos son más manipulables para ser obtenidos y utilizados en los distintos metodos que los requieren para completar su función.
 
 ## * Struct 
-Se realiza un variable de tipo struct quien es un puntero, ya que se utiliza para poder realizar la unica asignación de memoria dinamica y poder agregar cualquier tipo de dato. Los datos que esta estructura contiene son int, char, double, float y long, los cuales tienen un diferente tamaño en bytes
+Se realiza un variable de tipo struct quien es un puntero, ya que se utiliza para poder realizar la unica asignación de memoria dinamica y poder agregar cualquier tipo de dato. Los datos que esta estructura contiene son int, char, double, float y long, los cuales tienen un diferente tamaño en bytes. Además, existe una estructura que guarda los datos del socket que funciona como servidor
 
 ## * Condicionales
 Se utilizan una serie de condicionales multiples para poder realizar las verificación adecuadas en las los datos que agrega el programador al IDE, estos condicional ayudan a encontrar el tipo y saber que hacer con ellos, para que sea interpretado por el algoritmo.
