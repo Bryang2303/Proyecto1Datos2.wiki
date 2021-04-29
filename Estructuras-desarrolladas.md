@@ -13,6 +13,6 @@ Se utilizan una serie de condicionales multiples para poder realizar las verific
 Se cabe destacar que se desarrollan estructuras secuenciales cuando se asignan las variable ya sea de tipo string, int, QString. Por que para este programa son de gran importancia ya que como se manejan varios tipos de datos asignar ayuda a que existan menos confuciones y problemas en la ejecución.
 
 ## * Ciclos
-Se desarrollan estructuras ciclicas para poder recorrer los array o lista que se crearon para poder acceder a los datos de estas. Como este programa se basa en mucha lista que almacena datos esta estructura ciclica es de gran ayuda.
+Se desarrollan estructuras ciclicas para poder recorrer los array o lista que se crearon para poder acceder a los datos de estas. Como este programa se basa en mucha lista que almacena datos esta estructura ciclica es de gran ayuda. De hecho, todas las busquedas posibles de variables, de la existencia de estas o para la obtención de un dato importante en relación a alguna, son realizadas mediante ciclos "for", de manera que se va avanzando por la lista de variables declaradas. Por otra parte, existe un ciclo principal el cual permite recorrer cada linea de codigo y ejecutarla, realizando una gran cantidad de acciones, operaciones, llamadas, comparaciones o asignaciones en el proceso.
 
  
